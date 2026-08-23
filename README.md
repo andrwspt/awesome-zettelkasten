@@ -88,6 +88,7 @@
 
 ## Misc
 
+- [TopicSplit](https://github.com/andrwspt/topicsplit) — Free offline semantic text grouper. Split articles into atomic notes by meaning. Perfect for Zettelkasten atomization workflows. 100% client-side, no server, no API key.
 - [notenote.link](https://github.com/Maxence-L/notenote.link). A [Jekyll](https://jekyllrb.com) digital garden template, optimized for integration with [Obsidian](https://obsidian.md).
 - [roam-to-git](https://github.com/MatthieuBizien/roam-to-git). Automatic RoamResearch backup.
 - [slipbox](https://github.com/lggruspe/slipbox). A static site generator for Zettelkasten notes.
