@@ -101,3 +101,8 @@
 - [Mendeley](https://www.mendeley.com/)
 - [Zotero](https://www.zotero.org/)
 - [MarginNote](https://www.marginnote.com/)
+
+## Tools
+
+- [Meeting Splitter](https://andrwspt.github.io/topicsplit/meeting-splitter.html) - Free offline meeting transcript splitter. Paste any Zoom/Teams/Meet transcript → get clean topic-segmented notes. 100% browser-based, no upload. MIT licensed.
+- [TopicSplit](https://github.com/andrwspt/topicsplit) - Free offline semantic text grouper — split pasted text into topic segments by meaning. Perfect for atomizing notes in any Zettelkasten workflow. 100% browser-based, no server.
